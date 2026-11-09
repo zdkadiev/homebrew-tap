@@ -7,23 +7,23 @@ class Letopis < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/zdkadiev/letopis/releases/download/v0.3.0/letopis-0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "79c2375d25aa6737748c304d348bb08d3ebcb5d7d4e53baeca99fc487b8412a5"
+      url "https://github.com/zdkadiev/letopis/releases/download/v0.3.1/letopis-0.3.1-aarch64-apple-darwin.tar.gz"
+      sha256 "0bef1f1a47696657343e7c4c9c159e02e03d8ea381c98818879e3fe064750ec0"
     end
     on_intel do
-      url "https://github.com/zdkadiev/letopis/releases/download/v0.3.0/letopis-0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "35b44c44bd74996d0ffe131505d0a63d8bafbd384d59292848e40102300273ed"
+      url "https://github.com/zdkadiev/letopis/releases/download/v0.3.1/letopis-0.3.1-x86_64-apple-darwin.tar.gz"
+      sha256 "afa98b329a40f3690296a6629e016e98a12001bbfe232c21b21fc8c06817d432"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zdkadiev/letopis/releases/download/v0.3.0/letopis-0.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ba7ece30b868c2ac1fe6e87f1d61248e6e8248ba05c10e2b2699a33651719597"
+      url "https://github.com/zdkadiev/letopis/releases/download/v0.3.1/letopis-0.3.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2ecaa9fe8def40b5903b032400b7911b60b3ea27a401d42d7b44069bde400a2e"
     end
     on_intel do
-      url "https://github.com/zdkadiev/letopis/releases/download/v0.3.0/letopis-0.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4b61d29c4709a5d5e58706a82bbfc11338be449a37a2154de536841f4a7c9c96"
+      url "https://github.com/zdkadiev/letopis/releases/download/v0.3.1/letopis-0.3.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1d57191bd1546714d1be45ea2582625ea26638f78e0d541b5ee58b0bad7450ba"
     end
   end
 
@@ -50,6 +50,6 @@ class Letopis < Formula
     assert_empty checked.fetch("result").fetch("errors")
     assert_equal true, searched["ok"]
     assert_equal ["knowledge.md"], searched.fetch("result").map { |link| link.fetch("element_id") }
-    assert_equal "letopis 0.3.0\n", shell_output("#{bin}/letopis --version")
+    assert_equal "letopis 0.3.1\n", shell_output("#{bin}/letopis --version")
   end
 end
