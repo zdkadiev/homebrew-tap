@@ -7,23 +7,23 @@ class Letopis < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/zdkadiev/letopis/releases/download/v0.5.1/letopis-0.5.1-aarch64-apple-darwin.tar.gz"
-      sha256 "d88df9674bdb522becc02b5867f8ed4a3efa5c4533b607ffd3e93fa898168995"
+      url "https://github.com/zdkadiev/letopis/releases/download/v0.6.0/letopis-0.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "0ab8027ce741e2b8b3c30df33501581be49818f03a99dd0ee60de15e4bac9a76"
     end
     on_intel do
-      url "https://github.com/zdkadiev/letopis/releases/download/v0.5.1/letopis-0.5.1-x86_64-apple-darwin.tar.gz"
-      sha256 "779e28c15ef896f585aaf9b35ec47eb1f99a6f0b8b6964dfc2fee4f6684e71e8"
+      url "https://github.com/zdkadiev/letopis/releases/download/v0.6.0/letopis-0.6.0-x86_64-apple-darwin.tar.gz"
+      sha256 "8d62414e8b8fa9e7232dd1f3f1d687d3c8049f2ef313241567fa6865077e0ca9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zdkadiev/letopis/releases/download/v0.5.1/letopis-0.5.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "202e94ba37df8fde3ab601d074760f4b2306779c2e19152ee83e1e28ed2eb5a2"
+      url "https://github.com/zdkadiev/letopis/releases/download/v0.6.0/letopis-0.6.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fa381ce6ac5e3ee849309ebdfa989ae2829326afd948d2f35d85e2335ca017e3"
     end
     on_intel do
-      url "https://github.com/zdkadiev/letopis/releases/download/v0.5.1/letopis-0.5.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fbdd1da7a2c394ff8f0b97dc7bf43cdff48cc79efb81cc43a6b856a6fb1a45e1"
+      url "https://github.com/zdkadiev/letopis/releases/download/v0.6.0/letopis-0.6.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "60311329f565ac4a4f28f06e3998fec5c53ea19b6c30d93c3494fa3f9d3f66aa"
     end
   end
 
@@ -50,6 +50,6 @@ class Letopis < Formula
     assert_empty checked.fetch("result").fetch("problems")
     assert_equal true, searched["ok"]
     assert_equal ["knowledge.md"], searched.fetch("result").map { |link| link.fetch("element_id") }
-    assert_equal "letopis 0.5.1\n", shell_output("#{bin}/letopis --version")
+    assert_equal "letopis 0.6.0\n", shell_output("#{bin}/letopis --version")
   end
 end
